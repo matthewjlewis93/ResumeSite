@@ -1,0 +1,211 @@
+body {
+    margin: 0px;
+    width: 100%;
+    padding: 0px;
+}
+
+#heading-page {
+    background-color: #5a6642;
+    display: grid;
+    grid-template-columns: .12fr 1fr 1fr .12fr;
+    grid-template-rows: 1fr .5fr;
+    padding: 10px;
+
+}
+
+h1 {
+    font-size: 6.3rem;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    margin: 0px 0px 5px 0px;
+    line-height: 1;
+    width: 453px;
+}
+
+#heading-page h2 {
+    padding-left: 7px;
+    font-size: 3rem;
+    color: #8aaee7;
+    font-family: 'Noto Serif', serif;
+    font-weight: 200;
+    margin: 0px 0px 5px 0px;
+    line-height: 1.2;
+}
+
+#image-container {
+    display: flex;
+    justify-content: center;
+    grid-row: span 2;
+}
+
+#profile-img {
+    border-radius: 50%;
+    height: 400px;
+    border: 8px solid #8f8582;
+    box-sizing: content-box;
+}
+
+#about-me {
+    height: 500px;
+    background-image: url("./images/scenic2.jpg"); 
+    background-size: cover;
+}
+#about-me h2 {
+    font-family: 'DM Sans', sans-serif;
+    color: #e9c344;
+    padding-top: 36px;
+    padding-left: 50px;
+    margin: 0px;
+    font-size: 4rem;
+}
+#about-me p {
+    padding: 0px 0px 0px 50px;
+    font-size: 1.7rem;
+    color: white;
+    width: 75%;
+    font-family: 'Noto Serif', serif;
+    line-height: normal;
+    box-sizing: content-box;
+    text-shadow: 0px 0px 5px black;
+    font-weight: 400;
+}
+
+#skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#technical-skills {
+    background-color: #252d2c;
+    color: #8aaee7;
+    font-family: 'DM Sans', sans-serif;
+}
+
+#soft-skills {
+    color: #252d2c;
+    background-color: #8aaee7;
+    font-family: 'Noto Serif', serif;
+}
+
+.skill-grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    min-height: 500px;
+}
+
+
+#skills h3 {
+    font-size: 3rem;
+    padding-left: 50px;
+}
+
+h3#sql-item {
+    padding-left: 45px;
+}
+
+#contact-me {
+    height: 270px;
+    background-color: #5a6642;
+    color: #e9c344;
+}
+
+#contact-me h2 {
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+    padding-top: 36px;
+    margin: 0px;
+    font-size: 2rem;
+    padding-left: 50px;
+}
+
+#contact-me p {
+    font-family: 'Noto Serif', serif;
+    padding-left: 50px;
+}
+
+h6 {
+    font-size: 1.5rem;
+    color: white;
+    text-align: center;
+}
+
+@media (max-width: 950px) {
+    #heading-page {
+        grid-template-rows: .15fr .5fr 1fr .01fr .01fr .25fr;
+        grid-template-columns: 1fr;
+        padding: 0% 10%;
+    }
+
+    h1 {
+        font-size: 3.2rem;
+        text-align: center;
+        width: auto;
+    }
+
+    #image-container {
+        display: flex;
+        justify-content: center;
+        grid-row: span 1;
+    }
+
+    #profile-img {
+        height: 200px;
+        width: auto;
+
+    }
+
+    #heading-page h2 {
+        text-align: center;
+        font-size: 2rem;
+    }
+
+    #about-me {
+        
+        background-position: 15%;
+    }
+    #about-me h2 {
+        font-size: 3rem;
+        padding-left: 20px;
+        padding-top: 15px;
+    }
+    #about-me p {
+        font-size: 1.15rem;
+        padding: 0px 0px 0px 20px;
+        margin-top: 5px;
+        width: 90%;
+    }
+
+    #skills {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-grid {
+        min-height: 100px;
+    }
+
+    #skills h3 {
+        font-size: 1.8rem;
+        padding-left: 20px;
+        margin: 15px 0px 15px 0px;
+    }
+
+    h3#sql-item {
+        padding-left: 18px;
+    }
+
+    #contact-me {
+        height:200px;
+    }
+
+    #contact-me h2 {
+        padding-top: 20px;
+        padding-left: 0px;
+        text-align: center;
+    }
+    
+    #contact-me p {
+        padding-left: 0px;
+        text-align: center;
+    }
+}
